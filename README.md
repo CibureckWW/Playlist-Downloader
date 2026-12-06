@@ -1,5 +1,5 @@
 (https://github.com/user-attachments/files/35940758/README.md)
-# Playl# Playlist Downloader & Exporter
+# Playlist Downloader & Exporter
 
 Windows-приложение для переноса музыкальных плейлистов на компьютер
 **в точном исходном порядке**. Скачивает треки с площадок, которые умеет
