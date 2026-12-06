@@ -9,7 +9,7 @@ Windows-приложение для переноса музыкальных пл
 ![Python](https://img.shields.io/badge/python-3.10%E2%80%933.12-3776AB)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-![Главный экран](Playlist-Downloader/screenshots/main.png)
+![Главный экран](screenshots/main.png)
 
 ## Возможности
 
