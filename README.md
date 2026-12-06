@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35940758/README.md)
+(https://github.com/user-attachments/files/35940758/README.md)
 # Playl# Playlist Downloader & Exporter
 
 Windows-приложение для переноса музыкальных плейлистов на компьютер
